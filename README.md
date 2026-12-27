@@ -1,8 +1,8 @@
-<img src="room.svg" width="100%" alt="Manikanta’s pixel-art coding desk at night, with a city skyline and a sleeping cat">
+[<img src="room.svg" width="100%" alt="Manikanta’s pixel-art desk showing recent public commits. Open the full commit history.">](https://github.com/search?q=author%3AManikanta-0611+is%3Apublic+-repo%3AManikanta-0611%2FManikanta-0611&type=commits&s=committer-date&o=desc)
 
 <img src="about.svg" width="100%" alt="Hi, I’m Manikanta! Welcome to my little corner of GitHub.">
 
-[<img src="stats.svg" width="100%" alt="December 2026 snapshot · 13 public repositories · 5 stars received · 6 followers · Joined in 2025">](https://github.com/Manikanta-0611?tab=repositories)
+[<img src="stats.svg" width="100%" alt="13 public repositories · 5 stars received · 6 followers · Joined in 2025">](https://github.com/Manikanta-0611?tab=repositories)
 
 ### Featured projects
 
