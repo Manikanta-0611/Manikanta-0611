@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Manikanta-0611/AI-RESUME-ANALYSER"><img width="49%" src="resume.svg" alt="AI Resume Analyser · Python"></a>
-  <a href="https://github.com/Manikanta-0611/GENAI-with-groq-model"><img width="49%" src="chat.svg" alt="Groq Chatbot · Python"></a>
+  <a href="https://github.com/Manikanta-0611/IntelliCite"><img width="49%" src="chat.svg" alt="Groq Chatbot · Python"></a>
   <br>
   <a href="https://github.com/Manikanta-0611/PORTFOLIO"><img width="49%" src="folio.svg" alt="Portfolio · TypeScript"></a>
   <a href="https://github.com/Manikanta-0611/College-Fest"><img width="49%" src="fest.svg" alt="College Fest · JavaScript"></a>
